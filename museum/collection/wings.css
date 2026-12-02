@@ -1,0 +1,42 @@
+.wing-directory{margin-top:32px;padding-top:20px;border-top:1px solid #a5a299;display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 30px}
+.wing-directory a{font:19px/1.35 var(--serif);text-decoration:underline;text-decoration-color:#96938b;text-underline-offset:4px}
+.new-wing{--wing-ink:#dae3ff;--wing-tint:#afc4ff;--wing-paper:#17223b;--wing-rule:#3c4d6c;color:var(--wing-ink);background:var(--wing-paper);padding:clamp(35px,5vw,85px) clamp(22px,6vw,98px) clamp(52px,7.5vw,124px)}
+.wing-sound{--wing-paper:#132927;--wing-ink:#e3f0de;--wing-tint:#b5dfaa;--wing-rule:#415c52}
+.wing-human{--wing-paper:#2e202e;--wing-ink:#f6e6ef;--wing-tint:#efbed6;--wing-rule:#604956}
+.wing-substrates{--wing-paper:#28251e;--wing-ink:#f1e9d9;--wing-tint:#e7c58d;--wing-rule:#645947}
+.new-wing .wing-top{border-top:1px solid var(--wing-rule);padding-top:14px;display:flex;align-items:baseline;justify-content:space-between;gap:18px}
+.wing-top a,.wing-label,.wing-metadata,.wing-action,.wing-source,.textile-credit{font:500 11px/1.55 var(--mono);letter-spacing:.025em}
+.wing-top a,.wing-source{color:var(--wing-tint);text-decoration:underline;text-underline-offset:4px}
+.wing-label{text-transform:uppercase;color:var(--wing-tint);letter-spacing:.1em}
+.new-wing h2{font:italic 400 clamp(55px,7.2vw,111px)/.98 var(--serif);letter-spacing:-.06em;margin:clamp(24px,3.4vw,52px) 0}
+.feature-case{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(24px,4.5vw,72px);padding:12px 0 clamp(36px,5vw,76px)}
+.new-wing h3{font:400 clamp(32px,3.2vw,52px)/1.02 var(--serif);letter-spacing:-.045em;margin:11px 0 17px}
+.wing-metadata{color:var(--wing-tint);text-transform:uppercase}
+.wall-prose,.cabinet-copy p{font:400 clamp(17px,1.45vw,22px)/1.48 var(--serif);max-width:54ch;margin:0 0 13px}
+.wing-source{display:inline-block;margin:4px 0 0}
+.feature-instrument{min-width:0}
+.feature-instrument img,.cabinet-object img{display:block;width:100%;height:auto}
+.cabinet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,2.8vw,48px);row-gap:clamp(35px,4vw,65px)}
+.cabinet-object{min-width:0;border-top:1px solid var(--wing-rule);padding-top:13px}
+.cabinet-object img{aspect-ratio:500 / 230;object-fit:contain;background:#131b26}
+.cabinet-copy{padding-top:16px}
+.cabinet-copy h3{font-size:clamp(28px,2.45vw,42px);margin:8px 0 12px}
+.cabinet-copy p,.cabinet-copy details p{font:400 17px/1.45 var(--serif);color:var(--wing-ink);margin:0 0 10px}
+.cabinet-copy details{margin:12px 0 0}
+.cabinet-copy details summary{color:var(--wing-tint);font:500 11px/1.6 var(--mono);letter-spacing:.025em;cursor:pointer;display:list-item;width:fit-content}
+.cabinet-copy details[open] summary{margin-bottom:10px}
+.textile-study{margin:0;border:1px solid var(--wing-rule);background:#13130f}
+.textile-frame{height:clamp(300px,35vw,505px);padding:16px;display:grid;place-items:center}
+.textile-frame img{width:100%;height:100%;min-height:0;object-fit:contain}
+.textile-frame img[hidden]{display:none}
+.textile-controls{border-top:1px solid var(--wing-rule);display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px 0}
+.textile-controls button{cursor:pointer;font:12px/1.4 var(--mono);color:inherit;background:transparent;border:1px solid var(--wing-rule);padding:6px 12px}
+.textile-controls button[aria-pressed=true]{background:var(--wing-tint);color:#251d14}
+.textile-credit{margin:0;border:0;display:block;padding:10px 16px 14px;color:var(--wing-tint)}
+@media(max-width:1050px){.cabinet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.feature-case{grid-template-columns:minmax(0,1fr)}.new-wing h2{font-size:clamp(48px,11vw,78px)}}
+@media(max-width:590px){.cabinet-grid{grid-template-columns:minmax(0,1fr)}.wing-directory{gap:10px 20px}.wing-directory a{font-size:17px}}
+.feature-instrument .static-plate[hidden],.textile-controls[hidden]{display:none}
+.cabinet-grid + .feature-case{border-top:1px solid var(--wing-rule);margin-top:clamp(32px,5vw,75px);padding:clamp(25px,4vw,65px) 0 0}
+@media(min-width:1051px){.wing-human .cabinet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.feature-instrument .model-credit{font:11px/1.5 var(--mono);color:var(--wing-tint);margin:8px 0 0}

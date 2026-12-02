@@ -1,0 +1,143 @@
+/* Controls and instruments on the Quake and INTERCAL plinths. */
+.quake-study, .intercal-study {
+  --study-ink: #f6f0e9;
+  --study-muted: #b2b5c7;
+  --study-light: #b6c6ff;
+  --study-rgb: 143, 174, 255;
+  min-width: 0;
+  width: 100%;
+}
+.intercal-study {
+  --study-light: #f2c5d6;
+  --study-rgb: 213, 139, 174;
+}
+:is(.quake-study,.intercal-study) .value-study {
+  color: var(--study-ink);
+  font: 14px/1.5 var(--sans, sans-serif);
+}
+:is(.quake-study,.intercal-study) .value-study h3 {
+  margin: 0;
+  font: 400 clamp(25px, 3vw, 38px)/1.08 var(--serif, Georgia, serif);
+  letter-spacing: -.035em;
+}
+:is(.quake-study,.intercal-study) .study-description {
+  margin: 8px 0 18px;
+  max-width: 49ch;
+  color: var(--study-muted);
+}
+:is(.quake-study,.intercal-study) .maze-code {
+  background: linear-gradient(112deg, rgba(var(--study-rgb),.09), transparent 76%), #0c101a;
+  border: 1px solid rgba(var(--study-rgb),.28);
+  border-left: 2px solid var(--study-light);
+  padding: 14px clamp(12px, 2vw, 21px) 16px;
+}
+:is(.quake-study,.intercal-study) .maze-source {
+  display: block;
+  font: 11px/1.4 var(--mono,monospace);
+  color: var(--study-light);
+  padding-bottom: 10px;
+  margin-bottom: 9px;
+  border-bottom: 1px solid rgba(var(--study-rgb),.16);
+}
+:is(.quake-study,.intercal-study) .value-study code {
+  color: var(--study-ink);
+  font: 13px/1.75 var(--mono,monospace);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+:is(.quake-study,.intercal-study) .value-study input {
+  color: var(--study-ink);
+  background: rgba(var(--study-rgb),.15);
+  border: 1px solid rgba(var(--study-rgb),.75);
+  border-radius: 3px;
+  width: 3.4em;
+  padding: 2px 4px;
+  font: inherit;
+  line-height: 1.4;
+  text-align: center;
+}
+:is(.quake-study,.intercal-study) .value-study input[aria-invalid=true] {border-color:#ffa695}
+:is(.quake-study,.intercal-study) .value-study form>small {
+  color: var(--study-muted);
+  display: block;
+  margin: 7px 0 11px;
+  font-size: 12px;
+}
+:is(.quake-study,.intercal-study) .maze-actions {
+  display: flex;
+  gap: 7px;
+}
+:is(.quake-study,.intercal-study) .maze-actions button {
+  padding: 7px 13px;
+  border-radius: 3px;
+  cursor: pointer;
+  background: transparent;
+  color: var(--study-light);
+  border: 1px solid rgba(var(--study-rgb),.5);
+  font: 600 13px/1.4 var(--sans,sans-serif);
+}
+:is(.quake-study,.intercal-study) .maze-actions button:hover {border-color:var(--study-light)}
+:is(.quake-study,.intercal-study) .maze-actions button[type=submit] {
+  background: var(--study-light);
+  border-color: var(--study-light);
+  color: #111522;
+}
+:is(.quake-study,.intercal-study) :is(input,button):focus-visible {outline:2px solid var(--study-light);outline-offset:3px}
+:is(.quake-study,.intercal-study) .maze-error {color:#ffc3b6;font-size:13px;margin:8px 0 0}
+:is(.quake-study,.intercal-study) .maze-error:empty {display:none}
+:is(.quake-study,.intercal-study) .maze-result {
+  color: var(--study-muted);
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+.quake-study .estimate-panel, .intercal-study .courtesy-panel {
+  border-top: 1px solid rgba(var(--study-rgb),.24);
+  margin-top: 18px;
+  padding-top: 16px;
+}
+.quake-study .estimate-panel dl {
+  margin: 0 0 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.quake-study .estimate-panel dl div {flex:1 1 100px}
+.quake-study .estimate-panel dt, .quake-study .estimate-panel small {
+  font: 11px/1.45 var(--mono,monospace);
+  color: var(--study-muted);
+}
+.quake-study .estimate-panel dd {
+  margin: 2px 0 0;
+  font: 500 clamp(13px, 1.4vw, 18px)/1.4 var(--mono,monospace);
+  font-variant-numeric: tabular-nums;
+}
+.quake-study .estimate-panel dl div:first-child dd {color:var(--study-light)}
+.quake-study .q-track {
+  height: 9px;
+  margin: 10px 0 5px;
+  background: repeating-linear-gradient(to right,rgba(var(--study-rgb),.24) 0 1px,transparent 1px 5%) #181e2e;
+}
+.quake-study .q-track span {display:block;height:100%;background:var(--study-light)}
+.intercal-study .courtesy-strip {
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 4px;
+}
+.intercal-study .courtesy-strip span {
+  padding: 6px 2px;
+  border: 1px solid rgba(var(--study-rgb),.2);
+  color: var(--study-muted);
+  text-align: center;
+  font: 12px/1.3 var(--mono,monospace);
+}
+.intercal-study .courtesy-strip .polite {
+  color: #281622;
+  border-color: var(--study-light);
+  background: var(--study-light);
+}
+.intercal-study .courtesy-verdict {display:block;margin-top:10px;color:var(--study-light)}
+@media(max-width:440px) {
+  :is(.quake-study,.intercal-study) .value-study code{font-size:12px}
+  .quake-study .estimate-panel dl {display:grid;gap:4px}
+  .quake-study .estimate-panel dl div {display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+}
